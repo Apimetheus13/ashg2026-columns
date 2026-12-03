@@ -2,6 +2,8 @@
 
 這個網站收錄個人分享的專欄，版面為每日早報。最新一批的頭條與更新，集中在頁面最上方、標有日期的早報區，並以標題連結清單列出；其後依序是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。Daily News 含「感染症與照護點檢測」小節。
 
+12/03 早報（臺北時間）取材自 12 月 2 日的 GenomeWeb Daily News。六則標題去掉 AACR 橫幅廣告後，新增專欄 155–159 共 5 篇。陰影方塊「Biomarker Testing in Pancreatic Cancer Remains Important」當贊助內容，不另開一篇：歐盟 11 月 16 日的上市許可與「適應症沒有把 RAS 檢測寫成處方門檻」補進第 60 篇。GenomeWeb 付費全文未讀，這次也沒有搜到這六則的公開網址。
+
 12/01 早報（臺北時間）取材自 11 月 30 日的 GenomeWeb Daily News。九則標題去掉要沿用的部分之後，新增專欄 147–154 共 8 篇。Caris 的第二件集體訴訟寫進第 143 篇：公開摘要寫超過 2,100 萬，訴狀未讀；Justia 上 11 月 24 日的 Davis 案是契約案件，沒有另開一篇。Arc 的 Virtual Cell Challenge 沿用第 131 篇，只補 11 月 24 日另一種計分，官方名次沒有改。上週五強其餘三篇的篇名未查證，說明在第 151 篇。GenomeWeb 付費全文未讀。
 
 11/26 早報新增第 146 篇。Ultima Genomics 與精創生技（PDC4PM）於 12 月 12 日在臺北寒舍喜來登合辦 BioAI and Genomics Symposium。Solaris 2.0 Max 的單片 200 億 reads、30x 基因體 60 美元、單機一年 6 萬個 30x，仍是廠商宣稱，尚未有第三方獨立驗證。文中保留講者履歷的直接對照、精創與台基盟的區分、PMIA 頭銜和公開報導的落差，以及進場要聽的三件事。獨立分享頁是 `columns/146-ultima-bioai-taipei.html`。
@@ -40,7 +42,7 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-01。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+更新於 2026-12-03。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/ashg2026-columns/>
 
