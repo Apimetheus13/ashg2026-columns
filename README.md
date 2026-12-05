@@ -44,6 +44,6 @@
 
 更新於 2026-12-03。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
-線上閱讀：<https://apimetheus13.github.io/ashg2026-columns/>
+線上閱讀：<https://apimetheus13.github.io/base-and-token/>
 
 本站是靜態網頁，由 GitHub Pages 從儲存庫根目錄的 `index.html` 發布。
